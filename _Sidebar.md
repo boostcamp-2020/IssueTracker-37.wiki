@@ -13,3 +13,4 @@
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/5.-Coding-Convention)
 - [PR Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/4.-PR-Convention)
 - [Issue Management](https://github.com/boostcamp-2020/IssueTracker-37/wiki/6.-Issues-Management)
+- [Daily Scrum Template]()
