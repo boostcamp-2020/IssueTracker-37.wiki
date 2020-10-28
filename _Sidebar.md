@@ -1,13 +1,15 @@
-### [🙆🏻‍♂️Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
+### [🙆🏻‍♂️ Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
 
-### 👨🏻‍💻Tech
+### 👨🏻‍💻 Tech
+[Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
 
-### 📝Agile Process
+### 📝 Agile Process
 <details><summary> 1주차 Sprint</summary>
 </details>
 
-### 💁🏻Rules
+### 💁🏻 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1.-Ground-Rule)
 - [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/3.-Commit-Convention)
 - [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/5.-Coding-Convention)
 - [PR Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/4.-PR-Convention)
+- [Issue Management](https://github.com/boostcamp-2020/IssueTracker-37/wiki/6.-Issues-Management)
