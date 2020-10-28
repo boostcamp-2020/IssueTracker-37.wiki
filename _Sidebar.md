@@ -1,7 +1,7 @@
 ### [🙆🏻‍♂️ Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
 
 ### 👨🏻‍💻 Tech
-[Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
+- [Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
 
 ### 📝 Agile Process
 <details><summary> 1주차 Sprint</summary>
