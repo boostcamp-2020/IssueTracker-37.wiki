@@ -1,7 +1,9 @@
-[🙆🏻‍♂️Home]
+### [🙆🏻‍♂️Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
 
-[👨🏻‍💻Tech]
+### 👨🏻‍💻Tech
 
-[📝Agile Process]
+### 📝Agile Process
+<details><summary> 1주차 Sprint</summary>
+</details>
 
-[💁🏻Rules]
+### 💁🏻Rules
