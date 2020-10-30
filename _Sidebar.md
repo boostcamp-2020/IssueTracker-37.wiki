@@ -3,6 +3,14 @@
 ### 👨🏻‍💻 Tech
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
 
+### 💁🏻 Rules
+- [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1.-Ground-Rule)
+- [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/3.-Commit-Convention)
+- [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/5.-Coding-Convention)
+- [PR Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/4.-PR-Convention)
+- [Issue Management](https://github.com/boostcamp-2020/IssueTracker-37/wiki/6.-Issues-Management)
+- [Daily Scrum Template](https://github.com/boostcamp-2020/IssueTracker-37/wiki/7.-Daily-Scrum-Template)
+
 ### 📝 Agile Process
 <details><summary> 1주차 Sprint</summary>
 
@@ -16,11 +24,3 @@
 
 ### 🧐 회고
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
-
-### 💁🏻 Rules
-- [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1.-Ground-Rule)
-- [Commit Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/3.-Commit-Convention)
-- [Coding Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/5.-Coding-Convention)
-- [PR Convention](https://github.com/boostcamp-2020/IssueTracker-37/wiki/4.-PR-Convention)
-- [Issue Management](https://github.com/boostcamp-2020/IssueTracker-37/wiki/6.-Issues-Management)
-- [Daily Scrum Template](https://github.com/boostcamp-2020/IssueTracker-37/wiki/7.-Daily-Scrum-Template)
