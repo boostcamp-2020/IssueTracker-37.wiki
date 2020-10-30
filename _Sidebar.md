@@ -14,6 +14,8 @@
 ### :couple: Peer Session
 - [1주차(Group38)](https://github.com/boostcamp-2020/IssueTracker-37/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8-18%EA%B7%B8%EB%A3%B9)
 
+### 🧐 회고
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
 
 ### 💁🏻 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1.-Ground-Rule)
