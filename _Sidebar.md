@@ -4,7 +4,7 @@
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
 - [Backlog](https://docs.google.com/spreadsheets/d/1I4r4KTmzjdYUg7-R_qTWRfR1UDUo5JL6P-VQsew-LsA/edit#gid=0)
 - [API Document](https://docs.google.com/spreadsheets/d/1I4r4KTmzjdYUg7-R_qTWRfR1UDUo5JL6P-VQsew-LsA/edit#gid=708707684)
-- [ERD]()
+- [ERD](https://github.com/boostcamp-2020/IssueTracker-37/wiki/ERD)
 
 ### 💁🏻 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1.-Ground-Rule)
