@@ -19,6 +19,11 @@
 
 - [2020-10-29 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-10-29-Daily-Scrum)
 - [2020-10-30 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-10-30-Daily-Scrum)
+
+</details>
+
+<details><summary> 2주차 Sprint</summary>
+
 - [2020-11-02 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-11-02-Daily-Scrum)
 
 </details>
