@@ -3,7 +3,7 @@
 ### 👨🏻‍💻 Tech
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
 - [Backlog](https://docs.google.com/spreadsheets/d/1I4r4KTmzjdYUg7-R_qTWRfR1UDUo5JL6P-VQsew-LsA/edit#gid=0)
-- [API Document](https://docs.google.com/spreadsheets/d/1I4r4KTmzjdYUg7-R_qTWRfR1UDUo5JL6P-VQsew-LsA/edit#gid=708707684)
+- [API Document](https://www.notion.so/API-Document-e10e2ece3ada42ccba0235a489b69d33)
 - [ERD](https://github.com/boostcamp-2020/IssueTracker-37/wiki/ERD)
 
 ### 💁🏻 Rules
