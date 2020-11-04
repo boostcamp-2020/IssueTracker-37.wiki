@@ -30,6 +30,7 @@
 
 - [2020-11-02 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-11-02-Daily-Scrum)
 - [2020-11-03 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-11-03-Daily-Scrum)
+- [2020-11-04 Scrum](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2020-11-04-Daily-Scrum)
 
 </details>
 
