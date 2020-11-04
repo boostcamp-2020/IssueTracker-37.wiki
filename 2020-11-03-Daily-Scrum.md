@@ -3,7 +3,8 @@
 ## 전날 한 일
 **`J059 김학준`**
 - React atomic design 패턴 적용(공동)
-- API 문서작성
+- API 문서작성 
+
 **`J098 송원석`**
 - 종각 모같코
 - React atomic design 패턴 적용(공동)
