@@ -15,7 +15,7 @@
 - [Daily Scrum Template](https://github.com/boostcamp-2020/IssueTracker-37/wiki/7.-Daily-Scrum-Template)
 
 ### 📝 Agile Process
-<details><summary> 1주차 Sprint</summary>
+<details><summary> 📆 1주차 Sprint</summary>
 
 <br>
 
@@ -24,7 +24,7 @@
 
 </details>
 
-<details><summary> 2주차 Sprint</summary>
+<details><summary> 📆 2주차 Sprint</summary>
 
 <br>
 
@@ -36,7 +36,7 @@
 
 </details>
 
-<details><summary> 3주차 Sprint</summary>
+<details><summary> 📆 3주차 Sprint</summary>
 
 <br>
 
