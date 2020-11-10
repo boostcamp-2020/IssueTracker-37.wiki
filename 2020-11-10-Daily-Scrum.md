@@ -10,7 +10,7 @@
 - 관련 컴포넌트(LabelItem, LabelForm 등) 구현
 - 페어프로그래밍
 - ImgTitleCount props 추가
-- 
+
 
 **`J118 오지훈`**
 - Issue 생성 페이지 구현
