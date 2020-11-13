@@ -51,6 +51,7 @@
 - [1주차(Group38)](https://github.com/boostcamp-2020/IssueTracker-37/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-1%EC%A3%BC%EC%B0%A8-18%EA%B7%B8%EB%A3%B9)
 - [2주차(Group28)](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-28%EA%B7%B8%EB%A3%B9)
 - [3주차(Group24)](https://github.com/boostcamp-2020/IssueTracker-37/wiki/Peer-3%EC%A3%BC%EC%B0%A8-(Group24))
+- [3주차(Group25)](https://github.com/boostcamp-2020/IssueTracker-37/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-3%EC%A3%BC%EC%B0%A8-25%EA%B7%B8%EB%A3%B9)
 
 ### 🧐 회고
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-37/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0)
