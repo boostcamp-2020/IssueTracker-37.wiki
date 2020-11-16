@@ -1,4 +1,4 @@
-### [🏡 Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
+### [🙆🏻‍♂️ Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
 
 ### 👨🏻‍💻 Tech
 - [Git Flow](https://github.com/boostcamp-2020/IssueTracker-37/wiki/2.-Git-Flow)
